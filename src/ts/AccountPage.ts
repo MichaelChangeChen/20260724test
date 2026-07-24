@@ -53,10 +53,10 @@ export default defineComponent({
     const handleSave = async payload => {
       if (selectedAccount.value) {
         await accountStore.updateAccount(selectedAccount.value.id, payload)
-        await loadAccounts()
       } else {
         await accountStore.createAccount(payload)
       }
+      await loadAccounts()
       dialogVisible.value = false
       selectedAccount.value = null
     }

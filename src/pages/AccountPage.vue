@@ -27,20 +27,26 @@
         />
       </div>
       <div class="dashboard-card-body">
-        <div class="account-stats-grid">
-          <v-card class="stats-card" elevation="3">
-            <div class="stats-label">總帳號</div>
-            <div class="stats-number">{{ summaries[0].value }}</div>
-          </v-card>
-          <v-card class="stats-card" elevation="3">
-            <div class="stats-label">啟用中</div>
-            <div class="stats-number">{{ summaries[1].value }}</div>
-          </v-card>
-          <v-card class="stats-card" elevation="3">
-            <div class="stats-label">已停用</div>
-            <div class="stats-number">{{ summaries[2].value }}</div>
-          </v-card>
-        </div>
+		<v-row class="mb-2">
+			<v-col cols="12" sm="4">
+				<v-card class="stats-card" elevation="3">
+					<div class="stats-label">總帳號</div>
+					<div class="stats-number">{{ summaries[0].value }}</div>
+				</v-card>
+			</v-col>
+			<v-col cols="12" sm="4">
+				<v-card class="stats-card" elevation="3">
+					<div class="stats-label">啟用中</div>
+					<div class="stats-number">{{ summaries[1].value }}</div>
+				</v-card>
+			</v-col>
+			<v-col cols="12" sm="4">
+				<v-card class="stats-card" elevation="3">
+					<div class="stats-label">已停用</div>
+					<div class="stats-number">{{ summaries[2].value }}</div>
+				</v-card>
+			</v-col>
+		</v-row>
 
 		<v-progress-linear v-if="accountStore.loading" indeterminate color="primary" class="list-progress" />
 
