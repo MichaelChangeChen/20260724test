@@ -1,0 +1,46 @@
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eef4fb 0%, #f8fbff 100%);
+}
+
+.login-panel {
+  max-width: 520px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 28px 80px rgba(20, 40, 75, 0.12);
+  border: 1px solid rgba(145, 158, 171, 0.14);
+}
+
+.login-panel__header {
+  text-align: center;
+}
+
+.login-panel__header .text-h5 {
+  letter-spacing: 0.02em;
+}
+
+.login-panel__footer {
+  font-size: 0.92rem;
+  color: #5f6c7b;
+}
+
+.login-actions {
+  margin-bottom: 18px;
+}
+
+.login-panel v-sheet {
+  background: #f7f9fc;
+}
+
+.login-panel .v-btn {
+  border-radius: 999px;
+}
+
+.login-panel .forgot-link {
+  color: #5468ff;
+  text-decoration: none;
+}
+
+.login-panel .forgot-link:hover {
+  text-decoration: underline;
+}
